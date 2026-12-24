@@ -7,7 +7,7 @@ Most of the help we get is from people who use the dashboard every day: municipa
 provinces, regions and shared mobility providers. They tell us what is broken, what is
 missing and what could be easier.
 
-Dashboard Deelmobiliteit is a project by the non-profit organisation [CROW](https://crow.nl/). From 2027 it will be managed by [DOVA](https://dova.nu/).
+Dashboard Deelmobiliteit is maintained by [DOVA](https://dova.nu/).
 
 ## Contents
 

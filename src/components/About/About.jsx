@@ -14,7 +14,7 @@ const About = () => {
       <div className="mx-auto pb-8">
         <div
           dangerouslySetInnerHTML={{ __html: marked.parse(`
-Het Dashboard is een mooi voorbeeld van een open source ontwikkeling door en voor overheden. Onder regie van <a href="https://www.crow.nl/" target="_blank" rel="noopener noreferrer">CROW</a> hebben overheden (veelal gemeenten) samen dit dashboard gerealiseerd. Zij zijn ook een belangrijke groep gebruikers ervan. De bedoeling is dat het beheer van het dashboard overgaat naar <a href="https://dova.nu/" target="_blank" rel="noopener noreferrer">DOVA</a>.
+Het Dashboard is een mooi voorbeeld van een open source ontwikkeling door en voor overheden. Onder regie van <a href="https://www.crow.nl/" target="_blank" rel="noopener noreferrer">CROW</a> hebben overheden (veelal gemeenten) samen dit dashboard gerealiseerd. Zij zijn ook een belangrijke groep gebruikers ervan. Het beheer van het dashboard ligt bij <a href="https://dova.nu/" target="_blank" rel="noopener noreferrer">DOVA</a>.
 
 ## Hoe werkt het?
 

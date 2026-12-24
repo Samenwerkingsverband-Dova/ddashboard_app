@@ -9,7 +9,7 @@ const VeelgesteldeVragen = () => {
           dangerouslySetInnerHTML={{ __html: marked.parse(`
 ## Hoe krijg ik toegang tot het Dashboard?
 
-Via het CROW of via info@dashboarddeelmobiliteit.nl kun je een login aanvragen. Afhankelijk van je taak en de afspraken over de data kun je vervolgens toegang krijgen tot de dashboard informatie voor gebieden en/of van aanbieders. Zo kunnen gemeente medewerkers over het algemeen toegang krijgen voor het dashboard in hun gemeente. Aanbieders van deelfietsen kunnen uiteraard toegang krijgen tot alle informatie van hun deelfietsen. Neem voor vragen over de rechten ook contact op met het CROW of info@dashboarddeelmobiliteit.nl.
+Via [DOVA](https://dova.nu/) of via info@dashboarddeelmobiliteit.nl kun je een login aanvragen. Afhankelijk van je taak en de afspraken over de data kun je vervolgens toegang krijgen tot de dashboard informatie voor gebieden en/of van aanbieders. Zo kunnen gemeente medewerkers over het algemeen toegang krijgen voor het dashboard in hun gemeente. Aanbieders van deelfietsen kunnen uiteraard toegang krijgen tot alle informatie van hun deelfietsen. Neem voor vragen over de rechten ook contact op met DOVA of info@dashboarddeelmobiliteit.nl.
 
 ## Is de software open source?
 
